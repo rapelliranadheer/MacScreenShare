@@ -1,0 +1,38 @@
+# macOS / Xcode
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.app/
+*.dmg
+
+# Windows / Visual Studio / C++ / .NET
+windows/build/
+windows/bin/
+windows/obj/
+windows/out/
+windows/x64/
+windows/Release/
+windows/Debug/
+windows/.vs/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.user
+*.suo
+*.sln.docstates
+
+# Local secrets / overrides
+*.local
+.env
+Local.xcconfig
