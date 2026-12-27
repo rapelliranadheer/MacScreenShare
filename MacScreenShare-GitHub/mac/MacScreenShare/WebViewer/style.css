@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  color: #f3f4f6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1f2937 0%, #090b10 70%);
+}
+
+.card {
+  width: min(360px, 90vw);
+  background: rgba(17, 24, 39, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  text-align: center;
+}
+
+.card h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+#pair-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#pin-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 26px;
+  letter-spacing: 8px;
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: #0b1020;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  color: #fff;
+  outline: none;
+}
+
+#pin-input:focus {
+  border-color: #3b82f6;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #2563eb;
+  color: #fff;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.error {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #f87171;
+}
+
+#viewer-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #000;
+}
+
+#remote-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  outline: none;
+  background: #000;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#hud {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  opacity: 0.9;
+  transition: opacity 0.25s ease;
+  z-index: 10;
+}
+
+#hud.dim {
+  opacity: 0.08;
+}
+
+#hud:hover {
+  opacity: 1;
+}
+
+#status-badge {
+  font-size: 12px;
+  color: #e5e7eb;
+  padding: 0 6px;
+}
+
+#hud button {
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+#hud button:hover {
+  background: rgba(255, 255, 255, 0.24);
+}

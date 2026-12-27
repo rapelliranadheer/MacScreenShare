@@ -1,0 +1,449 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		40CB137AB002DBBF83652407 /* ClipboardSyncManager.swift */ = {isa = PBXBuildFile; fileRef = E1A21F4B2E2630CCAA515502 /* ClipboardSyncManager.swift */; };
+		769DFE95DEC363C068F35DDE /* PipelineDiagnostics.swift */ = {isa = PBXBuildFile; fileRef = 1C2C470ECB26F0451BBFDC6E /* PipelineDiagnostics.swift */; };
+		238E01B5A8D4A5B4C18E426F /* NativeStreamServer.swift */ = {isa = PBXBuildFile; fileRef = 3F91B67E54D7116147784D8B /* NativeStreamServer.swift */; };
+		10D52A730747FFE3F72E1AB8 /* VideoToolboxEncoder.swift */ = {isa = PBXBuildFile; fileRef = 8E94099979F15D1F15C14168 /* VideoToolboxEncoder.swift */; };
+		2489F2917F55C6437191D9AF /* style.css in Resources */ = {isa = PBXBuildFile; fileRef = 5D12D9251233DEF60F151108 /* style.css */; };
+		37BB04599631AA21D9D41763 /* KeyCodeMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BDCBA1C280F795573991D0C /* KeyCodeMap.swift */; };
+		41B733FBB03C02C285CE6601 /* WebRTCManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FA793267ED6BB1AE37C3670 /* WebRTCManager.swift */; };
+		62954C716C5212F6A23ADB0F /* VirtualDisplayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C59164992F0D974B299406 /* VirtualDisplayManager.swift */; };
+		71FAA127AF0BDC4166B51B33 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 3A90AE2B53859A4C7A9448CD /* index.html */; };
+		753587283F831AB64A295FF7 /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = 0819C68FDD01BBEDC002347C /* WebRTC */; };
+		84D8ADEB1A6AC692DF86ECC5 /* ScreenCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D840B806CD074D3A23229C7 /* ScreenCaptureManager.swift */; };
+		85D45BCB5597ECF6D913361E /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38DC1FE831C04771EC3A25B3 /* AppController.swift */; };
+		A4ED4514860255F03DD687A5 /* app.js in Resources */ = {isa = PBXBuildFile; fileRef = 26B995EBAB47F76203FDB6A8 /* app.js */; };
+		AAE1472E941ED74EA767CA48 /* MacScreenShareApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63F3B11B7AA51202AE51D6BD /* MacScreenShareApp.swift */; };
+		E907E934FEFA695658A9FC77 /* LocalServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0D4854259698BE9CF94E46 /* LocalServer.swift */; };
+		EDA38D94806F4AED682A64C8 /* InputInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045CA77C80A836B2E15B60A7 /* InputInjector.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E1A21F4B2E2630CCAA515502 /* ClipboardSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClipboardSyncManager.swift"; sourceTree = "<group>"; };
+		1C2C470ECB26F0451BBFDC6E /* PipelineDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PipelineDiagnostics.swift"; sourceTree = "<group>"; };
+		3F91B67E54D7116147784D8B /* NativeStreamServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NativeStreamServer.swift"; sourceTree = "<group>"; };
+		8E94099979F15D1F15C14168 /* VideoToolboxEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VideoToolboxEncoder.swift"; sourceTree = "<group>"; };
+		045CA77C80A836B2E15B60A7 /* InputInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputInjector.swift; sourceTree = "<group>"; };
+		26B995EBAB47F76203FDB6A8 /* app.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = app.js; sourceTree = "<group>"; };
+		38DC1FE831C04771EC3A25B3 /* AppController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppController.swift; sourceTree = "<group>"; };
+		3A90AE2B53859A4C7A9448CD /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+		5D12D9251233DEF60F151108 /* style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = style.css; sourceTree = "<group>"; };
+		63F3B11B7AA51202AE51D6BD /* MacScreenShareApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacScreenShareApp.swift; sourceTree = "<group>"; };
+		7BDCBA1C280F795573991D0C /* KeyCodeMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyCodeMap.swift; sourceTree = "<group>"; };
+		7D840B806CD074D3A23229C7 /* ScreenCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureManager.swift; sourceTree = "<group>"; };
+		83337B230418E62273C481A3 /* CGVirtualDisplayPrivate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CGVirtualDisplayPrivate.h; sourceTree = "<group>"; };
+		84C59164992F0D974B299406 /* VirtualDisplayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualDisplayManager.swift; sourceTree = "<group>"; };
+		86276A30CB70F95170B92B86 /* MacScreenShare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacScreenShare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B0D4854259698BE9CF94E46 /* LocalServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalServer.swift; sourceTree = "<group>"; };
+		8FA793267ED6BB1AE37C3670 /* WebRTCManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRTCManager.swift; sourceTree = "<group>"; };
+		A63A61A7E0A068E6D1F72DCE /* MacScreenShare.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MacScreenShare.entitlements; sourceTree = "<group>"; };
+		AEA67381CF86D9555EEC80E5 /* Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Bridging-Header.h"; sourceTree = "<group>"; };
+		FFDAA00C6BF241B53589F559 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		77141F05E8C16D38A709FA89 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				753587283F831AB64A295FF7 /* WebRTC in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3355C61FC1785B25EB43CF08 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				63F3B11B7AA51202AE51D6BD /* MacScreenShareApp.swift */,
+				38DC1FE831C04771EC3A25B3 /* AppController.swift */,
+				FFDAA00C6BF241B53589F559 /* Info.plist */,
+				A63A61A7E0A068E6D1F72DCE /* MacScreenShare.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3E111F76CB60DF92578B1349 /* Input */ = {
+			isa = PBXGroup;
+			children = (
+				E1A21F4B2E2630CCAA515502 /* ClipboardSyncManager.swift */,
+				7BDCBA1C280F795573991D0C /* KeyCodeMap.swift */,
+				045CA77C80A836B2E15B60A7 /* InputInjector.swift */,
+			);
+			path = Input;
+			sourceTree = "<group>";
+		};
+		428F457F67915861A52C22D9 /* MacScreenShare */ = {
+			isa = PBXGroup;
+			children = (
+				3355C61FC1785B25EB43CF08 /* App */,
+				CA658439EC59DBA1BF0491C1 /* Display */,
+				95035EC7ECCA0B1490E3B923 /* Capture */,
+				D722D1196ECA24AD0AACF19F /* Streaming */,
+				3E111F76CB60DF92578B1349 /* Input */,
+				80E89F21E6FA706481130561 /* WebViewer */,
+			);
+			path = MacScreenShare;
+			sourceTree = "<group>";
+		};
+		4E76161CCF543616E033AD19 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				86276A30CB70F95170B92B86 /* MacScreenShare.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		80E89F21E6FA706481130561 /* WebViewer */ = {
+			isa = PBXGroup;
+			children = (
+				3A90AE2B53859A4C7A9448CD /* index.html */,
+				5D12D9251233DEF60F151108 /* style.css */,
+				26B995EBAB47F76203FDB6A8 /* app.js */,
+			);
+			path = WebViewer;
+			sourceTree = "<group>";
+		};
+		95035EC7ECCA0B1490E3B923 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				7D840B806CD074D3A23229C7 /* ScreenCaptureManager.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		CA658439EC59DBA1BF0491C1 /* Display */ = {
+			isa = PBXGroup;
+			children = (
+				84C59164992F0D974B299406 /* VirtualDisplayManager.swift */,
+				83337B230418E62273C481A3 /* CGVirtualDisplayPrivate.h */,
+				AEA67381CF86D9555EEC80E5 /* Bridging-Header.h */,
+			);
+			path = Display;
+			sourceTree = "<group>";
+		};
+		D722D1196ECA24AD0AACF19F /* Streaming */ = {
+			isa = PBXGroup;
+			children = (
+				1C2C470ECB26F0451BBFDC6E /* PipelineDiagnostics.swift */,
+				3F91B67E54D7116147784D8B /* NativeStreamServer.swift */,
+				8E94099979F15D1F15C14168 /* VideoToolboxEncoder.swift */,
+				8B0D4854259698BE9CF94E46 /* LocalServer.swift */,
+				8FA793267ED6BB1AE37C3670 /* WebRTCManager.swift */,
+			);
+			path = Streaming;
+			sourceTree = "<group>";
+		};
+		EC287C97D64A8477E5661C0B = {
+			isa = PBXGroup;
+			children = (
+				428F457F67915861A52C22D9 /* MacScreenShare */,
+				4E76161CCF543616E033AD19 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FB4D9F338E566D8759963FF5 /* MacScreenShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9162818EE1093E541DFFE81 /* Build configuration list for PBXNativeTarget "MacScreenShare" */;
+			buildPhases = (
+				E5BB785519D1B496BEA45473 /* Sources */,
+				77141F05E8C16D38A709FA89 /* Frameworks */,
+				0A534F615999D64482DEA053 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacScreenShare;
+			packageProductDependencies = (
+				0819C68FDD01BBEDC002347C /* WebRTC */,
+			);
+			productName = MacScreenShare;
+			productReference = 86276A30CB70F95170B92B86 /* MacScreenShare.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7018C43A9AAD18A694766514 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					FB4D9F338E566D8759963FF5 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = B452EF7C03B5048DF849A32A /* Build configuration list for PBXProject "MacScreenShare" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EC287C97D64A8477E5661C0B;
+			packageReferences = (
+				D29C0A0CA3BEDFC24BE1795F /* XCRemoteSwiftPackageReference "WebRTC" */,
+			);
+			productRefGroup = 4E76161CCF543616E033AD19 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FB4D9F338E566D8759963FF5 /* MacScreenShare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A534F615999D64482DEA053 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71FAA127AF0BDC4166B51B33 /* index.html in Resources */,
+				2489F2917F55C6437191D9AF /* style.css in Resources */,
+				A4ED4514860255F03DD687A5 /* app.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E5BB785519D1B496BEA45473 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40CB137AB002DBBF83652407 /* ClipboardSyncManager.swift */,
+				769DFE95DEC363C068F35DDE /* PipelineDiagnostics.swift */,
+				238E01B5A8D4A5B4C18E426F /* NativeStreamServer.swift */,
+				10D52A730747FFE3F72E1AB8 /* VideoToolboxEncoder.swift */,
+				AAE1472E941ED74EA767CA48 /* MacScreenShareApp.swift in Sources */,
+				85D45BCB5597ECF6D913361E /* AppController.swift in Sources */,
+				62954C716C5212F6A23ADB0F /* VirtualDisplayManager.swift in Sources */,
+				84D8ADEB1A6AC692DF86ECC5 /* ScreenCaptureManager.swift in Sources */,
+				E907E934FEFA695658A9FC77 /* LocalServer.swift in Sources */,
+				41B733FBB03C02C285CE6601 /* WebRTCManager.swift in Sources */,
+				37BB04599631AA21D9D41763 /* KeyCodeMap.swift in Sources */,
+				EDA38D94806F4AED682A64C8 /* InputInjector.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0288065B1E30929246545F0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Manual;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		596739037C6BCE306945E8A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MacScreenShare/App/MacScreenShare.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MacScreenShare/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.MacScreenShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MacScreenShare/Display/Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B3A4C3D490D447F8E11DEFBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Manual;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FF1A4A6100BD9F04F31A082A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MacScreenShare/App/MacScreenShare.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MacScreenShare/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.MacScreenShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MacScreenShare/Display/Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A9162818EE1093E541DFFE81 /* Build configuration list for PBXNativeTarget "MacScreenShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				596739037C6BCE306945E8A8 /* Debug */,
+				FF1A4A6100BD9F04F31A082A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B452EF7C03B5048DF849A32A /* Build configuration list for PBXProject "MacScreenShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3A4C3D490D447F8E11DEFBB /* Debug */,
+				0288065B1E30929246545F0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D29C0A0CA3BEDFC24BE1795F /* XCRemoteSwiftPackageReference "WebRTC" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stasel/WebRTC.git";
+			requirement = {
+				kind = exactVersion;
+				version = 159.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0819C68FDD01BBEDC002347C /* WebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D29C0A0CA3BEDFC24BE1795F /* XCRemoteSwiftPackageReference "WebRTC" */;
+			productName = WebRTC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7018C43A9AAD18A694766514 /* Project object */;
+}

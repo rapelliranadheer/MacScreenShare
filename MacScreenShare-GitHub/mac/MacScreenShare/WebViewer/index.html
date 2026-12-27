@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mac Extended Display</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="pair-screen" class="overlay">
+    <div class="card">
+      <h1>Mac Extended Display</h1>
+      <p class="subtitle">Enter the 6-digit PIN shown in the Mac menu bar app.</p>
+      <form id="pair-form" autocomplete="off">
+        <input
+          id="pin-input"
+          type="text"
+          inputmode="numeric"
+          pattern="[0-9]*"
+          maxlength="6"
+          placeholder="000000"
+          autofocus
+          required
+        />
+        <button id="connect-btn" type="submit">Connect</button>
+      </form>
+      <div id="pair-error" class="error hidden"></div>
+    </div>
+  </div>
+
+  <div id="viewer-screen" class="hidden">
+    <video id="remote-video" autoplay playsinline muted tabindex="0"></video>
+
+    <div id="hud">
+      <span id="status-badge">Connecting…</span>
+      <button id="fullscreen-btn" type="button">Fullscreen</button>
+      <button id="disconnect-btn" type="button">Disconnect</button>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
