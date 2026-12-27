@@ -1,0 +1,17 @@
+# Compiled binaries & object files (upload MacScreenViewer.exe via GitHub Releases instead)
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+
+# Runtime logs & local config
+*.log
+*.ini
+selftest_report.txt
+
+# Build / release staging directories
+build/
+release/
+dist/
